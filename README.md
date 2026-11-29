@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 39,900** · tick 5571 · 27 living species · 7 nations
+**Year 40,000** · tick 5572 · 26 living species · 7 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 40,000** The Lyvaera are gone, crowded out as the Poupam Compact spreads
 - **Year 39,900** A plague sweeps through Segias Order
 - **Year 39,900** Koufith Dominion launches its first ship beyond the sky
 - **Year 39,900** Vykrux Order launches its first ship beyond the sky
@@ -18,27 +19,26 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 38,500** Poupam Compact launches its first ship beyond the sky
 - **Year 38,500** Koufith Dominion enters the Space Age
 - **Year 38,300** Segias Order launches its first ship beyond the sky
-- **Year 38,000** Vykrux Order enters the Space Age
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Drulem Kingdom | Space Age | 42,253 | 128 | 48 |
-| Poupam Compact | Space Age | 31,187 | 70 | 74 |
-| Vykrux Order | Space Age | 30,533 | 87 | 71 |
-| Hoquax Realm | Space Age | 27,445 | 20 | 74 |
-| Koufith Dominion | Space Age | 25,559 | 55 | 64 |
-| Maeshuth Order | Space Age | 17,208 | 85 | 74 |
-| Segias Order | Space Age | 7,369 | 92 | 54 |
+| Drulem Kingdom | Space Age | 42,211 | 128 | 44 |
+| Poupam Compact | Space Age | 31,067 | 70 | 74 |
+| Vykrux Order | Space Age | 29,593 | 87 | 70 |
+| Hoquax Realm | Space Age | 27,432 | 20 | 74 |
+| Koufith Dominion | Space Age | 25,186 | 55 | 61 |
+| Maeshuth Order | Space Age | 17,443 | 88 | 70 |
+| Segias Order | Space Age | 8,093 | 92 | 54 |
 
 ## Most common species
 
-- **Riroxons**: tiny cold-loving filter-feeders, 119,616 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 111,121 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 109,397 alive
-- **Hiamami**: tiny temperate grazers, 104,769 alive (thinking)
-- **Kukutha**: tiny heat-loving filter-feeders, 104,209 alive
-- **Huhaxops**: tiny temperate filter-feeders, 100,204 alive
-- **Kronourari**: tiny cold-loving filter-feeders, 75,476 alive
-- **Yaehuxons**: tiny temperate sea hunters, 62,135 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 119,456 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 112,082 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 108,808 alive
+- **Hiamami**: tiny temperate grazers, 101,108 alive (thinking)
+- **Kukutha**: tiny heat-loving filter-feeders, 98,893 alive
+- **Huhaxops**: tiny temperate filter-feeders, 98,855 alive
+- **Kronourari**: tiny cold-loving filter-feeders, 76,411 alive
+- **Yaehuxons**: tiny temperate sea hunters, 61,407 alive
