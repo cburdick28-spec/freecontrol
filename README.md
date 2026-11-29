@@ -1,12 +1,15 @@
 # The world of Yusax
 
-**Year 39,800** · tick 5570 · 27 living species · 7 nations
+**Year 39,900** · tick 5571 · 27 living species · 7 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 39,900** A plague sweeps through Segias Order
+- **Year 39,900** Koufith Dominion launches its first ship beyond the sky
+- **Year 39,900** Vykrux Order launches its first ship beyond the sky
 - **Year 39,400** The world cools. Glaciers creep down from the poles
 - **Year 39,300** Maeshuth Order launches its first ship beyond the sky
 - **Year 39,100** Hoquax Realm launches its first ship beyond the sky
@@ -16,29 +19,26 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 38,500** Koufith Dominion enters the Space Age
 - **Year 38,300** Segias Order launches its first ship beyond the sky
 - **Year 38,000** Vykrux Order enters the Space Age
-- **Year 38,000** Drulem Kingdom launches its first ship beyond the sky
-- **Year 37,500** Nipal Compact launches its first ship beyond the sky
-- **Year 37,500** The Githixops crawl out of the sea. Descendants of the Riroxons now walk on land
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Drulem Kingdom | Space Age | 41,728 | 127 | 48 |
-| Vykrux Order | Space Age | 32,060 | 87 | 74 |
-| Poupam Compact | Space Age | 31,361 | 70 | 72 |
-| Hoquax Realm | Space Age | 27,463 | 20 | 71 |
-| Koufith Dominion | Space Age | 25,490 | 55 | 67 |
-| Maeshuth Order | Space Age | 16,562 | 82 | 71 |
-| Segias Order | Space Age | 12,323 | 92 | 63 |
+| Drulem Kingdom | Space Age | 42,253 | 128 | 48 |
+| Poupam Compact | Space Age | 31,187 | 70 | 74 |
+| Vykrux Order | Space Age | 30,533 | 87 | 71 |
+| Hoquax Realm | Space Age | 27,445 | 20 | 74 |
+| Koufith Dominion | Space Age | 25,559 | 55 | 64 |
+| Maeshuth Order | Space Age | 17,208 | 85 | 74 |
+| Segias Order | Space Age | 7,369 | 92 | 54 |
 
 ## Most common species
 
-- **Riroxons**: tiny cold-loving filter-feeders, 120,161 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 110,405 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 110,269 alive
-- **Kukutha**: tiny heat-loving filter-feeders, 109,829 alive
-- **Hiamami**: tiny temperate grazers, 108,440 alive (thinking)
-- **Huhaxops**: tiny temperate filter-feeders, 101,928 alive
-- **Kronourari**: tiny cold-loving filter-feeders, 74,740 alive
-- **Yaehuxons**: tiny temperate sea hunters, 63,028 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 119,616 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 111,121 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 109,397 alive
+- **Hiamami**: tiny temperate grazers, 104,769 alive (thinking)
+- **Kukutha**: tiny heat-loving filter-feeders, 104,209 alive
+- **Huhaxops**: tiny temperate filter-feeders, 100,204 alive
+- **Kronourari**: tiny cold-loving filter-feeders, 75,476 alive
+- **Yaehuxons**: tiny temperate sea hunters, 62,135 alive
