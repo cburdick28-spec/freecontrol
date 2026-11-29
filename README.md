@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 41,200** · tick 5584 · 26 living species · 6 nations
+**Year 41,300** · tick 5585 · 26 living species · 6 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,20 +24,20 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Hoquax Realm | Space Age | 34,386 | 28 | 74 |
-| Koufith Dominion | Space Age | 29,543 | 71 | 72 |
-| Vykrux Order | Space Age | 26,139 | 87 | 72 |
-| Drulem Kingdom | Space Age | 23,232 | 107 | 53 |
-| Vaegith Chosen | Industrial Age | 18,929 | 58 | 64 |
-| Segias Order | Space Age | 8,770 | 92 | 61 |
+| Hoquax Realm | Space Age | 35,385 | 28 | 75 |
+| Koufith Dominion | Space Age | 30,996 | 74 | 70 |
+| Vykrux Order | Space Age | 26,107 | 87 | 70 |
+| Drulem Kingdom | Space Age | 23,683 | 106 | 53 |
+| Vaegith Chosen | Industrial Age | 19,295 | 62 | 64 |
+| Segias Order | Space Age | 8,757 | 92 | 64 |
 
 ## Most common species
 
-- **Kroshaxons**: tiny temperate filter-feeders, 115,664 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 114,612 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 112,190 alive
-- **Huhaxops**: tiny temperate filter-feeders, 96,937 alive
-- **Hiamami**: tiny temperate grazers, 83,148 alive (thinking)
-- **Kronourari**: tiny cold-loving filter-feeders, 78,641 alive
-- **Yaehuxons**: tiny temperate sea hunters, 58,048 alive
-- **Sethelids**: tiny temperate scavengers, 52,033 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 116,554 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 115,963 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 112,961 alive
+- **Huhaxops**: tiny temperate filter-feeders, 97,581 alive
+- **Hiamami**: tiny temperate grazers, 82,808 alive (thinking)
+- **Kronourari**: tiny cold-loving filter-feeders, 79,516 alive
+- **Yaehuxons**: tiny temperate sea hunters, 58,236 alive
+- **Sethelids**: tiny temperate scavengers, 52,208 alive
