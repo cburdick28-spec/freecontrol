@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 44,100** · tick 5613 · 27 living species · 3 nations
+**Year 44,200** · tick 5614 · 27 living species · 4 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 44,200** Civil war tears Vaegith Chosen apart. The Myre Theocracy break away
 - **Year 43,800** A plague sweeps through Koufith Dominion
 - **Year 43,500** The Hiamami raise their newest nation: the Shoyix Theocracy
 - **Year 43,000** Drulem Kingdom leaves for the stars, its cities standing empty after 31,000 years
@@ -18,23 +19,23 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 41,200** The Vososons crawl out of the sea. Descendants of the Sethelids now walk on land
 - **Year 40,800** The Kraetena are gone, crowded out as the Koufith Dominion spreads
 - **Year 40,700** The Shapulae crawl out of the sea. Descendants of the Sethelids now walk on land
-- **Year 40,600** Poupam Compact leaves for the stars, its cities standing empty after 17,300 years
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Vaegith Chosen | Industrial Age | 66,834 | 154 | 12 |
-| Koufith Dominion | Space Age | 54,535 | 117 | 45 |
-| Shoyix Theocracy | Stone Age | 591 | 5 | 69 |
+| Koufith Dominion | Space Age | 60,257 | 122 | 44 |
+| Vaegith Chosen | Industrial Age | 45,425 | 104 | 41 |
+| Myre Theocracy | Renaissance | 23,149 | 53 | 60 |
+| Shoyix Theocracy | Stone Age | 618 | 6 | 68 |
 
 ## Most common species
 
-- **Riroxons**: tiny cold-loving filter-feeders, 164,450 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 163,804 alive
-- **Hiamami**: tiny temperate grazers, 152,122 alive (thinking)
-- **Huhaxops**: tiny temperate filter-feeders, 114,880 alive
-- **Kronourari**: tiny cold-loving filter-feeders, 78,350 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 76,898 alive
-- **Rithiops**: tiny temperate grazers, 69,649 alive
-- **Sethelids**: tiny temperate scavengers, 60,504 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 166,258 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 162,216 alive
+- **Hiamami**: tiny temperate grazers, 152,291 alive (thinking)
+- **Huhaxops**: tiny temperate filter-feeders, 115,974 alive
+- **Kronourari**: tiny cold-loving filter-feeders, 77,945 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 75,340 alive
+- **Rithiops**: tiny temperate grazers, 72,488 alive
+- **Sethelids**: tiny temperate scavengers, 60,663 alive
