@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 43,100** · tick 5603 · 27 living species · 2 nations
+**Year 43,200** · tick 5604 · 26 living species · 2 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,16 +24,16 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Vaegith Chosen | Industrial Age | 45,031 | 113 | 52 |
-| Koufith Dominion | Space Age | 43,752 | 86 | 63 |
+| Vaegith Chosen | Industrial Age | 46,618 | 116 | 49 |
+| Koufith Dominion | Space Age | 45,132 | 91 | 64 |
 
 ## Most common species
 
-- **Thudriaxids**: tiny temperate filter-feeders, 162,289 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 149,687 alive
-- **Huhaxops**: tiny temperate filter-feeders, 115,625 alive
-- **Hiamami**: tiny temperate grazers, 115,153 alive (thinking)
-- **Kroshaxons**: tiny temperate filter-feeders, 98,990 alive
-- **Kronourari**: tiny cold-loving filter-feeders, 81,847 alive
-- **Yaehuxons**: tiny temperate sea hunters, 64,231 alive
-- **Sethelids**: tiny temperate scavengers, 57,207 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 163,515 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 150,835 alive
+- **Hiamami**: tiny temperate grazers, 117,649 alive (thinking)
+- **Huhaxops**: tiny temperate filter-feeders, 116,503 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 96,872 alive
+- **Kronourari**: tiny cold-loving filter-feeders, 81,535 alive
+- **Yaehuxons**: tiny temperate sea hunters, 64,025 alive
+- **Sethelids**: tiny temperate scavengers, 57,653 alive
