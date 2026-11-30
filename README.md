@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 42,200** · tick 5594 · 27 living species · 6 nations
+**Year 42,300** · tick 5595 · 27 living species · 5 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 42,300** Vykrux Order leaves for the stars, its cities standing empty after 24,800 years
 - **Year 41,600** The Kobroni are gone, crowded out as the Vykrux Order spreads
 - **Year 41,200** The Vososons crawl out of the sea. Descendants of the Sethelids now walk on land
 - **Year 40,800** The Kraetena are gone, crowded out as the Koufith Dominion spreads
@@ -18,26 +19,24 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 40,000** The Lyvaera are gone, crowded out as the Poupam Compact spreads
 - **Year 39,900** A plague sweeps through Segias Order
 - **Year 39,900** Koufith Dominion launches its first ship beyond the sky
-- **Year 39,900** Vykrux Order launches its first ship beyond the sky
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Hoquax Realm | Space Age | 37,955 | 28 | 77 |
-| Koufith Dominion | Space Age | 36,333 | 80 | 68 |
-| Vaegith Chosen | Industrial Age | 29,547 | 91 | 63 |
-| Vykrux Order | Space Age | 26,349 | 89 | 65 |
-| Drulem Kingdom | Space Age | 17,835 | 86 | 57 |
-| Segias Order | Space Age | 8,929 | 92 | 66 |
+| Hoquax Realm | Space Age | 37,991 | 28 | 74 |
+| Koufith Dominion | Space Age | 37,082 | 80 | 69 |
+| Vaegith Chosen | Industrial Age | 30,837 | 93 | 59 |
+| Drulem Kingdom | Space Age | 17,437 | 84 | 59 |
+| Segias Order | Space Age | 9,239 | 92 | 65 |
 
 ## Most common species
 
-- **Thudriaxids**: tiny temperate filter-feeders, 138,635 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 126,896 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 114,154 alive
-- **Huhaxops**: tiny temperate filter-feeders, 107,239 alive
-- **Hiamami**: tiny temperate grazers, 89,608 alive (thinking)
-- **Kronourari**: tiny cold-loving filter-feeders, 84,513 alive
-- **Yaehuxons**: tiny temperate sea hunters, 62,041 alive
-- **Sethelids**: tiny temperate scavengers, 53,852 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 141,241 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 128,599 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 113,395 alive
+- **Huhaxops**: tiny temperate filter-feeders, 108,431 alive
+- **Hiamami**: tiny temperate grazers, 91,867 alive (thinking)
+- **Kronourari**: tiny cold-loving filter-feeders, 84,732 alive
+- **Yaehuxons**: tiny temperate sea hunters, 62,571 alive
+- **Sethelids**: tiny temperate scavengers, 54,260 alive
