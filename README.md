@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 45,100** · tick 5623 · 27 living species · 3 nations
+**Year 45,200** · tick 5624 · 26 living species · 3 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,17 +24,17 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Koufith Dominion | Space Age | 114,610 | 152 | 23 |
-| Myre Theocracy | Renaissance | 16,662 | 62 | 64 |
-| Shoyix Theocracy | Stone Age | 1,494 | 11 | 73 |
+| Koufith Dominion | Space Age | 121,098 | 154 | 16 |
+| Myre Theocracy | Renaissance | 18,120 | 64 | 68 |
+| Shoyix Theocracy | Stone Age | 1,588 | 12 | 71 |
 
 ## Most common species
 
-- **Riroxons**: tiny cold-loving filter-feeders, 173,340 alive
-- **Hiamami**: tiny temperate grazers, 167,261 alive (thinking)
-- **Thudriaxids**: tiny temperate filter-feeders, 140,931 alive
-- **Huhaxops**: tiny temperate filter-feeders, 123,745 alive
-- **Kukutha**: tiny heat-loving filter-feeders, 114,024 alive
-- **Rithiops**: tiny temperate grazers, 96,893 alive
-- **Kronourari**: tiny cold-loving filter-feeders, 68,934 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 62,893 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 173,065 alive
+- **Hiamami**: tiny temperate grazers, 169,219 alive (thinking)
+- **Thudriaxids**: tiny temperate filter-feeders, 139,069 alive
+- **Huhaxops**: tiny temperate filter-feeders, 124,475 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 119,788 alive
+- **Rithiops**: tiny temperate grazers, 104,314 alive
+- **Kronourari**: tiny cold-loving filter-feeders, 67,719 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 61,874 alive
