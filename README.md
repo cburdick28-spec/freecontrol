@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 49,500** · tick 5667 · 27 living species · 5 nations
+**Year 49,600** · tick 5668 · 27 living species · 5 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,19 +24,19 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Atomic Age | 101,338 | 114 | 36 |
-| Zibrian Compact | Renaissance | 32,374 | 80 | 63 |
-| Shoyix Theocracy | Bronze Age | 4,494 | 22 | 76 |
-| Pyquaen Empire | Stone Age | 768 | 6 | 82 |
-| Zaequath Republic | Stone Age | 397 | 3 | 78 |
+| Momour League | Atomic Age | 101,839 | 114 | 34 |
+| Zibrian Compact | Renaissance | 33,368 | 82 | 60 |
+| Shoyix Theocracy | Bronze Age | 4,561 | 22 | 79 |
+| Pyquaen Empire | Stone Age | 850 | 7 | 81 |
+| Zaequath Republic | Stone Age | 451 | 3 | 78 |
 
 ## Most common species
 
-- **Kukutha**: tiny heat-loving filter-feeders, 282,924 alive
-- **Rithiops**: tiny temperate grazers, 155,530 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 139,353 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 114,329 alive
-- **Hiamami**: tiny temperate grazers, 113,233 alive (thinking)
-- **Kroshaxons**: tiny temperate filter-feeders, 101,499 alive
-- **Huhaxops**: tiny temperate filter-feeders, 96,528 alive
-- **Shaegothae**: tiny temperate grazers, 66,272 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 282,397 alive
+- **Rithiops**: tiny temperate grazers, 154,615 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 139,746 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 114,487 alive
+- **Hiamami**: tiny temperate grazers, 112,433 alive (thinking)
+- **Kroshaxons**: tiny temperate filter-feeders, 101,567 alive
+- **Huhaxops**: tiny temperate filter-feeders, 96,322 alive
+- **Yaehuxons**: tiny temperate sea hunters, 66,175 alive
