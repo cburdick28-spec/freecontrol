@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 49,200** · tick 5664 · 27 living species · 5 nations
+**Year 49,300** · tick 5665 · 27 living species · 5 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,19 +24,19 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Atomic Age | 99,427 | 113 | 42 |
-| Zibrian Compact | Renaissance | 30,138 | 75 | 71 |
-| Shoyix Theocracy | Bronze Age | 4,241 | 21 | 80 |
-| Pyquaen Empire | Stone Age | 614 | 4 | 78 |
-| Zaequath Republic | Stone Age | 243 | 3 | 74 |
+| Momour League | Atomic Age | 100,181 | 113 | 40 |
+| Zibrian Compact | Renaissance | 30,927 | 75 | 68 |
+| Shoyix Theocracy | Bronze Age | 4,336 | 21 | 79 |
+| Pyquaen Empire | Stone Age | 647 | 5 | 77 |
+| Zaequath Republic | Stone Age | 291 | 3 | 74 |
 
 ## Most common species
 
-- **Kukutha**: tiny heat-loving filter-feeders, 282,975 alive
-- **Rithiops**: tiny temperate grazers, 159,621 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 138,223 alive
-- **Hiamami**: tiny temperate grazers, 116,426 alive (thinking)
-- **Thudriaxids**: tiny temperate filter-feeders, 114,244 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 100,819 alive
-- **Huhaxops**: tiny temperate filter-feeders, 97,590 alive
-- **Shaegothae**: tiny temperate grazers, 67,206 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 283,454 alive
+- **Rithiops**: tiny temperate grazers, 157,582 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 138,497 alive
+- **Hiamami**: tiny temperate grazers, 115,187 alive (thinking)
+- **Thudriaxids**: tiny temperate filter-feeders, 114,215 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 101,118 alive
+- **Huhaxops**: tiny temperate filter-feeders, 97,074 alive
+- **Shaegothae**: tiny temperate grazers, 66,809 alive
