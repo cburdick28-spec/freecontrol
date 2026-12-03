@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 49,300** · tick 5665 · 27 living species · 5 nations
+**Year 49,400** · tick 5666 · 27 living species · 5 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,19 +24,19 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Atomic Age | 100,181 | 113 | 40 |
-| Zibrian Compact | Renaissance | 30,927 | 75 | 68 |
-| Shoyix Theocracy | Bronze Age | 4,336 | 21 | 79 |
-| Pyquaen Empire | Stone Age | 647 | 5 | 77 |
-| Zaequath Republic | Stone Age | 291 | 3 | 74 |
+| Momour League | Atomic Age | 100,806 | 113 | 38 |
+| Zibrian Compact | Renaissance | 31,547 | 78 | 68 |
+| Shoyix Theocracy | Bronze Age | 4,414 | 22 | 80 |
+| Pyquaen Empire | Stone Age | 711 | 5 | 79 |
+| Zaequath Republic | Stone Age | 343 | 3 | 75 |
 
 ## Most common species
 
-- **Kukutha**: tiny heat-loving filter-feeders, 283,454 alive
-- **Rithiops**: tiny temperate grazers, 157,582 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 138,497 alive
-- **Hiamami**: tiny temperate grazers, 115,187 alive (thinking)
-- **Thudriaxids**: tiny temperate filter-feeders, 114,215 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 101,118 alive
-- **Huhaxops**: tiny temperate filter-feeders, 97,074 alive
-- **Shaegothae**: tiny temperate grazers, 66,809 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 283,372 alive
+- **Rithiops**: tiny temperate grazers, 156,629 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 138,929 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 114,257 alive
+- **Hiamami**: tiny temperate grazers, 114,151 alive (thinking)
+- **Kroshaxons**: tiny temperate filter-feeders, 101,355 alive
+- **Huhaxops**: tiny temperate filter-feeders, 96,768 alive
+- **Shaegothae**: tiny temperate grazers, 66,521 alive
