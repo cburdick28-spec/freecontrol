@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 52,700** · tick 5699 · 27 living species · 9 nations
+**Year 52,800** · tick 5700 · 27 living species · 9 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,23 +24,23 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Atomic Age | 107,668 | 121 | 37 |
-| Zibrian Compact | Industrial Age | 72,246 | 118 | 42 |
-| Kufou Chosen | Renaissance | 15,240 | 41 | 59 |
-| Zybrum Empire | Industrial Age | 15,058 | 32 | 68 |
-| Shoyix Theocracy | Bronze Age | 11,041 | 52 | 50 |
-| Pyquaen Empire | Stone Age | 4,316 | 16 | 75 |
-| Vime Horde | Stone Age | 1,905 | 7 | 74 |
-| Zaequath Republic | Stone Age | 1,898 | 6 | 78 |
-| Makro Free Cities | Stone Age | 1,070 | 4 | 73 |
+| Momour League | Atomic Age | 108,359 | 122 | 36 |
+| Zibrian Compact | Industrial Age | 74,326 | 124 | 36 |
+| Zybrum Empire | Industrial Age | 15,102 | 32 | 68 |
+| Kufou Chosen | Renaissance | 14,543 | 41 | 64 |
+| Shoyix Theocracy | Bronze Age | 11,465 | 53 | 49 |
+| Pyquaen Empire | Bronze Age | 4,453 | 16 | 77 |
+| Vime Horde | Stone Age | 1,967 | 7 | 73 |
+| Zaequath Republic | Stone Age | 1,914 | 6 | 78 |
+| Makro Free Cities | Stone Age | 1,083 | 4 | 75 |
 
 ## Most common species
 
-- **Kukutha**: tiny heat-loving filter-feeders, 237,656 alive
-- **Rithiops**: tiny temperate grazers, 183,056 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 146,087 alive
-- **Hiamami**: tiny temperate grazers, 127,947 alive (thinking)
-- **Thudriaxids**: tiny temperate filter-feeders, 127,234 alive
-- **Huhaxops**: tiny temperate filter-feeders, 118,066 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 78,528 alive
-- **Sethelids**: tiny temperate scavengers, 60,061 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 237,524 alive
+- **Rithiops**: tiny temperate grazers, 183,771 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 144,939 alive
+- **Hiamami**: tiny temperate grazers, 129,297 alive (thinking)
+- **Thudriaxids**: tiny temperate filter-feeders, 127,498 alive
+- **Huhaxops**: tiny temperate filter-feeders, 118,070 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 77,849 alive
+- **Sethelids**: tiny temperate scavengers, 60,048 alive
