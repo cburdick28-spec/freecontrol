@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 56,700** · tick 5739 · 27 living species · 11 nations
+**Year 56,800** · tick 5740 · 27 living species · 11 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 56,800** Vime Horde and Zybrum Empire make peace after 500 years of war
 - **Year 56,500** Zybrum Empire sacks the capital of Vime Horde
 - **Year 56,400** Makro Free Cities is conquered by Zybrum Empire after 5,500 years
 - **Year 56,400** Kufou Chosen enters the Industrial Age
@@ -18,31 +19,30 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 56,000** Civil war tears Shoyix Theocracy apart. The Thudrul Order break away
 - **Year 55,900** Shoyix Theocracy and Shumith Republic make peace after 1,100 years of war
 - **Year 55,800** A plague sweeps through Momour League
-- **Year 55,800** Pyquaen Empire declares war on Kryhan Dynasty
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Atomic Age | 55,308 | 89 | 57 |
-| Kryhan Dynasty | Industrial Age | 47,622 | 93 | 66 |
-| Lypen Republic | Industrial Age | 39,811 | 39 | 71 |
-| Zibrian Compact | Atomic Age | 36,918 | 102 | 53 |
-| Zybrum Empire | Industrial Age | 22,791 | 47 | 66 |
-| Kufou Chosen | Industrial Age | 20,423 | 60 | 77 |
-| Shoyix Theocracy | Bronze Age | 7,099 | 60 | 33 |
-| Thudrul Order | Bronze Age | 2,680 | 26 | 66 |
-| Pyquaen Empire | Bronze Age | 2,026 | 20 | 68 |
-| Vime Horde | Bronze Age | 210 | 2 | 60 |
-| Shumith Republic | Bronze Age | 147 | 9 | 80 |
+| Momour League | Atomic Age | 56,904 | 89 | 62 |
+| Kryhan Dynasty | Industrial Age | 48,314 | 93 | 66 |
+| Lypen Republic | Industrial Age | 39,881 | 39 | 73 |
+| Zibrian Compact | Atomic Age | 36,192 | 102 | 50 |
+| Zybrum Empire | Industrial Age | 23,150 | 48 | 65 |
+| Kufou Chosen | Industrial Age | 20,000 | 60 | 79 |
+| Shoyix Theocracy | Bronze Age | 7,014 | 59 | 31 |
+| Thudrul Order | Bronze Age | 2,507 | 27 | 66 |
+| Pyquaen Empire | Bronze Age | 1,972 | 20 | 69 |
+| Vime Horde | Bronze Age | 159 | 1 | 63 |
+| Shumith Republic | Bronze Age | 142 | 9 | 79 |
 
 ## Most common species
 
-- **Kukutha**: tiny heat-loving filter-feeders, 337,050 alive
-- **Hiamami**: tiny temperate grazers, 137,181 alive (thinking)
-- **Kroshaxons**: tiny temperate filter-feeders, 110,173 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 109,302 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 83,972 alive
-- **Huhaxops**: tiny temperate filter-feeders, 76,492 alive
-- **Sethelids**: tiny temperate scavengers, 60,339 alive
-- **Yaehuxons**: tiny temperate sea hunters, 57,496 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 331,082 alive
+- **Hiamami**: tiny temperate grazers, 135,991 alive (thinking)
+- **Kroshaxons**: tiny temperate filter-feeders, 110,356 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 103,116 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 80,543 alive
+- **Huhaxops**: tiny temperate filter-feeders, 75,667 alive
+- **Sethelids**: tiny temperate scavengers, 60,245 alive
+- **Yaehuxons**: tiny temperate sea hunters, 57,289 alive
