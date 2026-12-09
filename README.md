@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 65,200** · tick 5824 · 27 living species · 4 nations
+**Year 65,300** · tick 5825 · 27 living species · 4 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,18 +24,18 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Space Age | 77,998 | 129 | 33 |
-| Shoyix Theocracy | Space Age | 13,418 | 77 | 58 |
-| Kufou Chosen | Space Age | 13,188 | 60 | 67 |
-| Thudrul Order | Atomic Age | 584 | 7 | 74 |
+| Momour League | Space Age | 78,555 | 131 | 35 |
+| Shoyix Theocracy | Space Age | 13,229 | 78 | 61 |
+| Kufou Chosen | Space Age | 12,691 | 62 | 64 |
+| Thudrul Order | Atomic Age | 578 | 9 | 72 |
 
 ## Most common species
 
-- **Kroshaxons**: tiny temperate filter-feeders, 115,871 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 110,425 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 99,477 alive
-- **Huhaxops**: tiny temperate filter-feeders, 87,717 alive
-- **Hiamami**: tiny temperate grazers, 80,107 alive (thinking)
-- **Kukutha**: tiny heat-loving filter-feeders, 69,486 alive
-- **Kronourari**: tiny cold-loving filter-feeders, 60,363 alive
-- **Yaehuxons**: tiny temperate sea hunters, 55,580 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 116,141 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 111,413 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 100,083 alive
+- **Huhaxops**: tiny temperate filter-feeders, 87,877 alive
+- **Hiamami**: tiny temperate grazers, 78,773 alive (thinking)
+- **Kukutha**: tiny heat-loving filter-feeders, 64,390 alive
+- **Kronourari**: tiny cold-loving filter-feeders, 61,020 alive
+- **Yaehuxons**: tiny temperate sea hunters, 55,195 alive
