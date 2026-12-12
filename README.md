@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 71,900** · tick 5891 · 27 living species · 9 nations
+**Year 72,000** · tick 5892 · 27 living species · 9 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 72,000** Haekoum Commonwealth enters the Atomic Age
 - **Year 70,300** The Souyounari learn to speak, tame fire, and bury their dead
 - **Year 70,200** A plague sweeps through Thudrul Order
 - **Year 70,100** Shoyix Theocracy and Haekoum Commonwealth make peace after 500 years of war
@@ -18,29 +19,28 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 68,900** The Gobriaxids raise their first nation: the Liatom Theocracy
 - **Year 68,800** The Nithasons learn to speak, tame fire, and bury their dead
 - **Year 68,700** Kufou Chosen leaves for the stars, its cities standing empty after 16,200 years
-- **Year 68,100** The Gobriaxids learn to speak, tame fire, and bury their dead
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Shoulou Covenant | Atomic Age | 74,327 | 85 | 74 |
-| Momour League | Space Age | 72,631 | 94 | 62 |
-| Shoyix Theocracy | Space Age | 53,237 | 125 | 27 |
-| Haekoum Commonwealth | Industrial Age | 33,150 | 55 | 81 |
-| Thudrul Order | Space Age | 27,954 | 59 | 71 |
-| Myyou Kingdom | Stone Age | 1,958 | 6 | 87 |
-| Shaedrith Theocracy | Stone Age | 1,245 | 4 | 72 |
-| Gaetyx Theocracy | Bronze Age | 777 | 2 | 74 |
-| Liatom Theocracy | Stone Age | 299 | 1 | 78 |
+| Shoulou Covenant | Atomic Age | 74,513 | 85 | 74 |
+| Momour League | Space Age | 72,452 | 94 | 66 |
+| Shoyix Theocracy | Space Age | 52,671 | 125 | 30 |
+| Haekoum Commonwealth | Atomic Age | 33,113 | 55 | 84 |
+| Thudrul Order | Space Age | 27,983 | 59 | 68 |
+| Myyou Kingdom | Stone Age | 1,982 | 6 | 86 |
+| Shaedrith Theocracy | Stone Age | 1,256 | 4 | 76 |
+| Gaetyx Theocracy | Bronze Age | 782 | 2 | 76 |
+| Liatom Theocracy | Stone Age | 302 | 1 | 77 |
 
 ## Most common species
 
-- **Kukutha**: tiny heat-loving filter-feeders, 214,176 alive
-- **Hiamami**: tiny temperate grazers, 195,237 alive (thinking)
-- **Thudriaxids**: tiny temperate filter-feeders, 157,336 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 152,973 alive
-- **Huhaxops**: tiny temperate filter-feeders, 129,834 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 81,045 alive
-- **Yaehuxons**: tiny temperate sea hunters, 64,177 alive
-- **Sethelids**: tiny temperate scavengers, 63,457 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 219,553 alive
+- **Hiamami**: tiny temperate grazers, 193,662 alive (thinking)
+- **Thudriaxids**: tiny temperate filter-feeders, 156,332 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 151,744 alive
+- **Huhaxops**: tiny temperate filter-feeders, 128,365 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 82,633 alive
+- **Yaehuxons**: tiny temperate sea hunters, 64,471 alive
+- **Sethelids**: tiny temperate scavengers, 63,495 alive
