@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 81,800** · tick 5990 · 27 living species · 10 nations
+**Year 81,900** · tick 5991 · 27 living species · 10 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 81,900** Momour League and Huges Empire make peace after 1,100 years of war
 - **Year 81,800** The Lutiari learn to speak, tame fire, and bury their dead
 - **Year 81,600** A plague sweeps through Huges Empire
 - **Year 81,400** Mithae Dominion launches its first ship beyond the sky
@@ -18,30 +19,29 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 80,600** The Rithiops are gone, crowded out as the Mithae Dominion spreads
 - **Year 80,500** Haekoum Commonwealth and Thigael Republic make peace after 500 years of war
 - **Year 80,500** Zoulon Republic launches its first ship beyond the sky
-- **Year 80,400** The Shibrouxari learn to speak, tame fire, and bury their dead
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Space Age | 76,895 | 103 | 52 |
-| Haekoum Commonwealth | Space Age | 46,708 | 118 | 54 |
-| Thudrul Order | Space Age | 42,092 | 123 | 43 |
-| Zoulon Republic | Space Age | 29,508 | 44 | 76 |
-| Huges Empire | Industrial Age | 26,817 | 40 | 65 |
-| Mithae Dominion | Space Age | 18,235 | 39 | 77 |
-| Thigael Republic | Industrial Age | 13,802 | 33 | 74 |
-| Gaetyx Theocracy | Iron Age | 1,903 | 3 | 65 |
-| Thibry Empire | Industrial Age | 826 | 11 | 79 |
-| Fapi Commonwealth | Industrial Age | 633 | 4 | 77 |
+| Momour League | Space Age | 77,875 | 101 | 52 |
+| Haekoum Commonwealth | Space Age | 46,105 | 118 | 52 |
+| Thudrul Order | Space Age | 41,045 | 123 | 40 |
+| Zoulon Republic | Space Age | 29,166 | 44 | 74 |
+| Huges Empire | Industrial Age | 27,558 | 42 | 66 |
+| Mithae Dominion | Space Age | 16,990 | 39 | 79 |
+| Thigael Republic | Industrial Age | 13,688 | 33 | 72 |
+| Gaetyx Theocracy | Iron Age | 1,909 | 3 | 68 |
+| Thibry Empire | Industrial Age | 789 | 11 | 76 |
+| Fapi Commonwealth | Industrial Age | 481 | 4 | 77 |
 
 ## Most common species
 
-- **Kukutha**: tiny heat-loving filter-feeders, 333,777 alive
-- **Hiamami**: tiny temperate grazers, 172,202 alive (thinking)
-- **Kroshaxons**: tiny temperate filter-feeders, 114,314 alive
-- **Huhaxops**: tiny temperate filter-feeders, 86,746 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 81,228 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 78,116 alive
-- **Sethelids**: tiny temperate scavengers, 63,088 alive
-- **Yaehuxons**: tiny temperate sea hunters, 56,768 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 329,413 alive
+- **Hiamami**: tiny temperate grazers, 168,173 alive (thinking)
+- **Kroshaxons**: tiny temperate filter-feeders, 114,491 alive
+- **Huhaxops**: tiny temperate filter-feeders, 86,737 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 79,848 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 77,165 alive
+- **Sethelids**: tiny temperate scavengers, 63,089 alive
+- **Yaehuxons**: tiny temperate sea hunters, 56,856 alive
