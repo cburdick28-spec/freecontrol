@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 79,700** · tick 5969 · 27 living species · 7 nations
+**Year 79,800** · tick 5970 · 27 living species · 7 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 79,800** The Kryzuxids learn to speak, tame fire, and bury their dead
 - **Year 79,700** Mithae Dominion enters the Space Age
 - **Year 79,700** The Hyquona learn to speak, tame fire, and bury their dead
 - **Year 79,700** The Liquaesops learn to speak, tame fire, and bury their dead
@@ -18,27 +19,26 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 77,200** A plague sweeps through Thudrul Order
 - **Year 77,200** A volcano erupts in the lands of Zoulon Republic
 - **Year 77,000** Haekoum Commonwealth launches its first ship beyond the sky
-- **Year 76,800** Haekoum Commonwealth and Mithae Dominion make peace after 400 years of war
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Space Age | 116,721 | 136 | 36 |
-| Thudrul Order | Space Age | 90,110 | 123 | 35 |
-| Haekoum Commonwealth | Space Age | 90,052 | 146 | 26 |
-| Zoulon Republic | Space Age | 29,128 | 44 | 79 |
-| Mithae Dominion | Space Age | 27,131 | 39 | 71 |
-| Thibry Empire | Industrial Age | 4,233 | 13 | 63 |
-| Gaetyx Theocracy | Iron Age | 1,797 | 3 | 67 |
+| Momour League | Space Age | 118,744 | 139 | 31 |
+| Haekoum Commonwealth | Space Age | 88,765 | 147 | 22 |
+| Thudrul Order | Space Age | 88,122 | 123 | 34 |
+| Zoulon Republic | Space Age | 29,339 | 44 | 78 |
+| Mithae Dominion | Space Age | 27,161 | 39 | 70 |
+| Thibry Empire | Industrial Age | 3,796 | 12 | 63 |
+| Gaetyx Theocracy | Iron Age | 1,805 | 3 | 71 |
 
 ## Most common species
 
-- **Kukutha**: tiny heat-loving filter-feeders, 313,264 alive
-- **Hiamami**: tiny temperate grazers, 298,836 alive (thinking)
-- **Thudriaxids**: tiny temperate filter-feeders, 120,979 alive
-- **Huhaxops**: tiny temperate filter-feeders, 103,752 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 92,833 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 91,950 alive
-- **Yaehuxons**: tiny temperate sea hunters, 60,841 alive
-- **Sethelids**: tiny temperate scavengers, 60,537 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 318,726 alive
+- **Hiamami**: tiny temperate grazers, 292,921 alive (thinking)
+- **Thudriaxids**: tiny temperate filter-feeders, 119,815 alive
+- **Huhaxops**: tiny temperate filter-feeders, 103,539 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 94,232 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 91,851 alive
+- **Sethelids**: tiny temperate scavengers, 60,740 alive
+- **Yaehuxons**: tiny temperate sea hunters, 60,691 alive
