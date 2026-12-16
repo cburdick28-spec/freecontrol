@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 79,100** · tick 5963 · 27 living species · 6 nations
+**Year 79,200** · tick 5964 · 27 living species · 6 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,20 +24,20 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Space Age | 117,053 | 136 | 34 |
-| Thudrul Order | Space Age | 100,036 | 123 | 42 |
-| Haekoum Commonwealth | Space Age | 83,370 | 135 | 41 |
-| Zoulon Republic | Atomic Age | 27,511 | 44 | 74 |
-| Mithae Dominion | Atomic Age | 26,171 | 36 | 74 |
-| Gaetyx Theocracy | Iron Age | 1,750 | 3 | 71 |
+| Momour League | Space Age | 120,832 | 138 | 27 |
+| Thudrul Order | Space Age | 98,908 | 123 | 43 |
+| Haekoum Commonwealth | Space Age | 85,304 | 138 | 40 |
+| Zoulon Republic | Atomic Age | 27,659 | 44 | 77 |
+| Mithae Dominion | Atomic Age | 26,545 | 37 | 78 |
+| Gaetyx Theocracy | Iron Age | 1,758 | 3 | 73 |
 
 ## Most common species
 
-- **Hiamami**: tiny temperate grazers, 315,221 alive (thinking)
-- **Kukutha**: tiny heat-loving filter-feeders, 285,523 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 125,529 alive
-- **Huhaxops**: tiny temperate filter-feeders, 109,292 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 97,955 alive
-- **Lybrurons**: tiny temperate grazers, 95,877 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 85,142 alive
-- **Yaehuxons**: tiny temperate sea hunters, 60,188 alive
+- **Hiamami**: tiny temperate grazers, 313,819 alive (thinking)
+- **Kukutha**: tiny heat-loving filter-feeders, 291,048 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 124,925 alive
+- **Huhaxops**: tiny temperate filter-feeders, 108,261 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 97,850 alive
+- **Lybrurons**: tiny temperate grazers, 90,389 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 86,447 alive
+- **Yaehuxons**: tiny temperate sea hunters, 60,578 alive
