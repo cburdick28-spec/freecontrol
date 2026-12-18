@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 86,700** · tick 6039 · 23 living species · 9 nations
+**Year 86,800** · tick 6040 · 23 living species · 9 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 86,800** Fire from the sky: Haekoum Commonwealth and Huges Empire trade atomic strikes
 - **Year 86,400** Fapi Commonwealth dwindles to nothing after 5,700 years
 - **Year 86,100** Thudrul Order dwindles to nothing after 30,100 years
 - **Year 86,100** Haekoum Commonwealth and Mithae Dominion make peace after 600 years of war
@@ -18,29 +19,28 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 85,900** Civil war tears Thudrul Order apart. The Vyshis Republic break away
 - **Year 85,900** Fire from the sky: Haekoum Commonwealth and Huges Empire trade atomic strikes
 - **Year 85,500** Mithae Dominion declares war on Haekoum Commonwealth
-- **Year 85,500** The world cools. Glaciers creep down from the poles
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Momour League | Space Age | 74,863 | 101 | 53 |
-| Thigael Republic | Space Age | 25,502 | 44 | 70 |
-| Huges Empire | Atomic Age | 24,598 | 100 | 43 |
-| Vyshis Republic | Industrial Age | 14,172 | 70 | 66 |
-| Haekoum Commonwealth | Space Age | 10,011 | 42 | 49 |
-| Mithae Dominion | Space Age | 4,582 | 57 | 56 |
-| Gaetyx Theocracy | Medieval Age | 3,619 | 19 | 74 |
-| Retul Covenant | Stone Age | 1,147 | 4 | 68 |
-| Thibry Empire | Atomic Age | 163 | 11 | 68 |
+| Momour League | Space Age | 76,354 | 101 | 52 |
+| Thigael Republic | Space Age | 25,800 | 44 | 71 |
+| Vyshis Republic | Industrial Age | 15,718 | 72 | 70 |
+| Huges Empire | Atomic Age | 14,813 | 100 | 21 |
+| Haekoum Commonwealth | Space Age | 6,394 | 42 | 29 |
+| Mithae Dominion | Space Age | 5,591 | 57 | 56 |
+| Gaetyx Theocracy | Medieval Age | 4,037 | 20 | 70 |
+| Retul Covenant | Stone Age | 1,163 | 4 | 72 |
+| Thibry Empire | Atomic Age | 202 | 11 | 65 |
 
 ## Most common species
 
-- **Hiamami**: tiny temperate grazers, 144,180 alive (thinking)
-- **Kukutha**: tiny heat-loving filter-feeders, 132,179 alive
-- **Huhaxops**: tiny temperate filter-feeders, 104,864 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 101,293 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 83,383 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 57,974 alive
-- **Sethelids**: tiny temperate scavengers, 49,095 alive
-- **Yaehuxons**: tiny temperate sea hunters, 25,111 alive
+- **Hiamami**: tiny temperate grazers, 162,377 alive (thinking)
+- **Kukutha**: tiny heat-loving filter-feeders, 145,098 alive
+- **Huhaxops**: tiny temperate filter-feeders, 119,573 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 104,520 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 93,626 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 66,966 alive
+- **Sethelids**: tiny temperate scavengers, 51,460 alive
+- **Yaehuxons**: tiny temperate sea hunters, 30,253 alive
