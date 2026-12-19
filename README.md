@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 89,900** · tick 6071 · 26 living species · 5 nations
+**Year 90,000** · tick 6072 · 27 living species · 5 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,19 +24,19 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Thigael Republic | Space Age | 26,783 | 60 | 70 |
-| Vyshis Republic | Atomic Age | 14,909 | 81 | 76 |
-| Gaetyx Theocracy | Medieval Age | 3,757 | 32 | 65 |
-| Niania Free Cities | Stone Age | 2,933 | 12 | 77 |
-| Retul Covenant | Bronze Age | 1,141 | 3 | 63 |
+| Thigael Republic | Space Age | 27,224 | 61 | 73 |
+| Vyshis Republic | Atomic Age | 14,474 | 81 | 79 |
+| Gaetyx Theocracy | Medieval Age | 3,712 | 31 | 60 |
+| Niania Free Cities | Stone Age | 3,030 | 12 | 78 |
+| Retul Covenant | Bronze Age | 1,092 | 4 | 61 |
 
 ## Most common species
 
-- **Hiamami**: tiny temperate grazers, 187,903 alive (thinking)
-- **Huhaxops**: tiny temperate filter-feeders, 119,118 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 115,213 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 103,398 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 96,611 alive
-- **Yaehuxons**: tiny temperate sea hunters, 53,394 alive
-- **Sethelids**: tiny temperate scavengers, 52,203 alive
-- **Kukutha**: tiny heat-loving filter-feeders, 51,977 alive
+- **Hiamami**: tiny temperate grazers, 184,425 alive (thinking)
+- **Huhaxops**: tiny temperate filter-feeders, 119,262 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 115,558 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 104,121 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 96,710 alive
+- **Yaehuxons**: tiny temperate sea hunters, 52,889 alive
+- **Sethelids**: tiny temperate scavengers, 51,790 alive
+- **Kukutha**: tiny heat-loving filter-feeders, 47,711 alive
