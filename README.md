@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 93,100** · tick 6103 · 27 living species · 6 nations
+**Year 93,200** · tick 6104 · 27 living species · 6 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,20 +24,20 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Vyshis Republic | Space Age | 32,288 | 107 | 70 |
-| Niania Free Cities | Bronze Age | 7,735 | 23 | 77 |
-| Gaetyx Theocracy | Renaissance | 5,060 | 30 | 33 |
-| Retul Covenant | Bronze Age | 3,087 | 18 | 67 |
-| Paerul Horde | Stone Age | 1,224 | 9 | 72 |
-| Vimu Theocracy | Stone Age | 352 | 1 | 72 |
+| Vyshis Republic | Space Age | 33,618 | 110 | 64 |
+| Niania Free Cities | Bronze Age | 7,950 | 23 | 78 |
+| Gaetyx Theocracy | Renaissance | 5,213 | 33 | 40 |
+| Retul Covenant | Bronze Age | 3,338 | 16 | 68 |
+| Paerul Horde | Stone Age | 1,380 | 10 | 73 |
+| Vimu Theocracy | Stone Age | 356 | 1 | 75 |
 
 ## Most common species
 
-- **Hiamami**: tiny temperate grazers, 225,413 alive (thinking)
-- **Huhaxops**: tiny temperate filter-feeders, 187,260 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 176,864 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 92,405 alive
-- **Riroxons**: tiny cold-loving filter-feeders, 92,384 alive
-- **Lybrurons**: tiny temperate grazers, 70,375 alive
-- **Vashuthari**: tiny cold-loving filter-feeders, 66,030 alive
-- **Yaehuxons**: tiny temperate sea hunters, 60,372 alive
+- **Hiamami**: tiny temperate grazers, 229,846 alive (thinking)
+- **Huhaxops**: tiny temperate filter-feeders, 188,583 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 179,103 alive
+- **Riroxons**: tiny cold-loving filter-feeders, 91,834 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 90,959 alive
+- **Lybrurons**: tiny temperate grazers, 71,621 alive
+- **Vashuthari**: tiny cold-loving filter-feeders, 67,390 alive
+- **Yaehuxons**: tiny temperate sea hunters, 60,286 alive
