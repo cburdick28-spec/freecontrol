@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 103,900** · tick 6211 · 27 living species · 11 nations
+**Year 104,000** · tick 6212 · 27 living species · 11 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,25 +24,25 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Niania Free Cities | Iron Age | 37,325 | 80 | 30 |
-| Gaetyx Theocracy | Medieval Age | 31,920 | 84 | 47 |
-| Poufoth Warbands | Medieval Age | 21,042 | 57 | 74 |
-| Pumour Free Cities | Renaissance | 11,565 | 35 | 73 |
-| Yyyou Theocracy | Iron Age | 5,700 | 15 | 60 |
-| Zuvaen Dominion | Iron Age | 3,899 | 18 | 67 |
-| Nokrour Chosen | Bronze Age | 2,989 | 8 | 74 |
-| Vevith Horde | Bronze Age | 2,169 | 15 | 77 |
-| Vimu Theocracy | Iron Age | 707 | 1 | 66 |
-| Kryril Chosen | Stone Age | 671 | 6 | 67 |
-| Roufyr Theocracy | Stone Age | 226 | 1 | 77 |
+| Niania Free Cities | Iron Age | 37,271 | 80 | 29 |
+| Gaetyx Theocracy | Medieval Age | 31,911 | 85 | 39 |
+| Poufoth Warbands | Medieval Age | 22,310 | 59 | 76 |
+| Pumour Free Cities | Renaissance | 12,357 | 36 | 72 |
+| Zuvaen Dominion | Iron Age | 3,844 | 18 | 64 |
+| Nokrour Chosen | Bronze Age | 3,027 | 8 | 75 |
+| Yyyou Theocracy | Iron Age | 2,854 | 14 | 63 |
+| Vevith Horde | Bronze Age | 2,372 | 16 | 78 |
+| Kryril Chosen | Stone Age | 772 | 7 | 67 |
+| Vimu Theocracy | Iron Age | 709 | 1 | 68 |
+| Roufyr Theocracy | Stone Age | 230 | 1 | 80 |
 
 ## Most common species
 
-- **Hiamami**: tiny temperate grazers, 339,138 alive (thinking)
-- **Kukutha**: tiny heat-loving filter-feeders, 208,176 alive
-- **Huhaxops**: tiny temperate filter-feeders, 136,853 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 129,640 alive
-- **Kashoulops**: tiny heat-loving filter-feeders, 125,879 alive
-- **Lybrurons**: tiny temperate grazers, 118,955 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 89,867 alive
-- **Vashuthari**: tiny cold-loving filter-feeders, 65,967 alive
+- **Hiamami**: tiny temperate grazers, 338,431 alive (thinking)
+- **Kukutha**: tiny heat-loving filter-feeders, 211,590 alive
+- **Huhaxops**: tiny temperate filter-feeders, 134,390 alive
+- **Kashoulops**: tiny heat-loving filter-feeders, 131,386 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 128,940 alive
+- **Lybrurons**: tiny temperate grazers, 120,397 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 91,460 alive
+- **Vashuthari**: tiny cold-loving filter-feeders, 65,468 alive
