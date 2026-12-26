@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 106,500** · tick 6237 · 27 living species · 12 nations
+**Year 106,600** · tick 6238 · 27 living species · 12 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 106,600** Poufoth Warbands declares war on Nokrour Chosen
 - **Year 106,500** Civil war tears Poufoth Warbands apart. The Paeshon League break away
 - **Year 106,400** Gaetyx Theocracy and Kraequyl Empire make peace after 400 years of war
 - **Year 106,300** A plague sweeps through Pumour Free Cities
@@ -18,32 +19,31 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 104,700** Pumour Free Cities enters the Industrial Age
 - **Year 104,600** Roufyr Theocracy dwindles to nothing after 1,000 years
 - **Year 104,300** Gaetyx Theocracy and Yyyou Theocracy make peace after 400 years of war
-- **Year 104,200** A plague sweeps through Yyyou Theocracy
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Niania Free Cities | Iron Age | 30,291 | 70 | 35 |
-| Gaetyx Theocracy | Medieval Age | 29,324 | 83 | 34 |
-| Pumour Free Cities | Industrial Age | 21,851 | 86 | 61 |
-| Poufoth Warbands | Renaissance | 20,745 | 91 | 59 |
-| Nokrour Chosen | Bronze Age | 5,903 | 19 | 71 |
-| Paeshon League | Medieval Age | 5,471 | 24 | 60 |
-| Vevith Horde | Bronze Age | 4,298 | 26 | 63 |
-| Zuvaen Dominion | Iron Age | 1,376 | 18 | 73 |
-| Kryril Chosen | Stone Age | 950 | 10 | 69 |
-| Vimu Theocracy | Medieval Age | 777 | 1 | 68 |
-| Kraequyl Empire | Iron Age | 502 | 7 | 63 |
-| Yyyou Theocracy | Medieval Age | 476 | 12 | 71 |
+| Niania Free Cities | Iron Age | 30,908 | 70 | 35 |
+| Gaetyx Theocracy | Medieval Age | 29,907 | 83 | 33 |
+| Pumour Free Cities | Industrial Age | 24,200 | 89 | 59 |
+| Poufoth Warbands | Renaissance | 20,714 | 94 | 55 |
+| Nokrour Chosen | Bronze Age | 6,191 | 20 | 69 |
+| Vevith Horde | Bronze Age | 4,388 | 27 | 66 |
+| Paeshon League | Medieval Age | 3,098 | 23 | 59 |
+| Zuvaen Dominion | Iron Age | 1,335 | 18 | 73 |
+| Kryril Chosen | Stone Age | 947 | 10 | 70 |
+| Vimu Theocracy | Medieval Age | 779 | 1 | 72 |
+| Kraequyl Empire | Iron Age | 442 | 7 | 66 |
+| Yyyou Theocracy | Medieval Age | 405 | 12 | 68 |
 
 ## Most common species
 
-- **Kashoulops**: tiny heat-loving filter-feeders, 210,837 alive
-- **Hiamami**: tiny temperate grazers, 197,668 alive (thinking)
-- **Kukutha**: tiny heat-loving filter-feeders, 187,145 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 116,265 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 94,918 alive
-- **Huhaxops**: tiny temperate filter-feeders, 89,839 alive
-- **Nithasons**: tiny heat-loving grazers, 89,144 alive (thinking)
-- **Liquaesids**: tiny temperate grazers, 81,868 alive (thinking)
+- **Kashoulops**: tiny heat-loving filter-feeders, 210,857 alive
+- **Hiamami**: tiny temperate grazers, 192,947 alive (thinking)
+- **Kukutha**: tiny heat-loving filter-feeders, 184,279 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 116,603 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 94,445 alive
+- **Huhaxops**: tiny temperate filter-feeders, 89,728 alive
+- **Nithasons**: tiny heat-loving grazers, 88,395 alive (thinking)
+- **Liquaesids**: tiny temperate grazers, 84,443 alive (thinking)
