@@ -1,12 +1,13 @@
 # The world of Yusax
 
-**Year 109,300** · tick 6265 · 27 living species · 12 nations
+**Year 109,400** · tick 6266 · 27 living species · 12 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
 
 ## Latest news
 
+- **Year 109,400** Pumour Free Cities enters the Atomic Age
 - **Year 109,300** Civil war tears Gaetyx Theocracy apart. The Miagi Free Cities break away
 - **Year 109,300** A dark age falls on Gaetyx Theocracy. Knowledge is lost
 - **Year 109,300** Yyyou Theocracy and Kraequyl Empire make peace after 700 years of war
@@ -18,32 +19,31 @@ Every commit is one century. Read the commit log and you are reading history.
 - **Year 108,400** Kraequyl Empire declares war on Gaetyx Theocracy
 - **Year 107,600** Thaenou Free Cities dwindles to nothing after 100 years
 - **Year 107,500** Civil war tears Gaetyx Theocracy apart. The Thaenou Free Cities break away
-- **Year 107,300** Poufoth Warbands collapses into ruin after 8,600 years
 
 ## Nations
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Pumour Free Cities | Industrial Age | 43,218 | 98 | 52 |
-| Niania Free Cities | Medieval Age | 39,373 | 70 | 43 |
-| Gaetyx Theocracy | Iron Age | 22,320 | 63 | 53 |
-| Nokrour Chosen | Iron Age | 14,158 | 59 | 53 |
-| Paeshon League | Medieval Age | 10,453 | 62 | 70 |
-| Vevith Horde | Bronze Age | 6,332 | 47 | 61 |
-| Miagi Free Cities | Iron Age | 4,960 | 14 | 60 |
-| Kryril Chosen | Iron Age | 1,631 | 10 | 70 |
-| Vimu Theocracy | Medieval Age | 852 | 1 | 68 |
-| Zuvaen Dominion | Medieval Age | 829 | 18 | 72 |
-| Kraequyl Empire | Medieval Age | 306 | 8 | 65 |
-| Yyyou Theocracy | Medieval Age | 33 | 5 | 52 |
+| Pumour Free Cities | Atomic Age | 43,696 | 98 | 54 |
+| Niania Free Cities | Medieval Age | 39,770 | 70 | 44 |
+| Gaetyx Theocracy | Medieval Age | 22,585 | 66 | 45 |
+| Nokrour Chosen | Iron Age | 14,590 | 60 | 53 |
+| Paeshon League | Medieval Age | 11,306 | 62 | 70 |
+| Vevith Horde | Iron Age | 6,484 | 47 | 57 |
+| Kryril Chosen | Iron Age | 1,703 | 10 | 69 |
+| Miagi Free Cities | Iron Age | 1,596 | 11 | 61 |
+| Vimu Theocracy | Medieval Age | 855 | 1 | 65 |
+| Zuvaen Dominion | Medieval Age | 834 | 18 | 70 |
+| Kraequyl Empire | Medieval Age | 342 | 8 | 66 |
+| Yyyou Theocracy | Medieval Age | 23 | 5 | 54 |
 
 ## Most common species
 
-- **Kashoulops**: tiny heat-loving filter-feeders, 196,969 alive
-- **Huhaxops**: tiny temperate filter-feeders, 147,788 alive
-- **Hiamami**: tiny temperate grazers, 136,711 alive (thinking)
-- **Kukutha**: tiny heat-loving filter-feeders, 128,111 alive
-- **Thudriaxids**: tiny temperate filter-feeders, 121,513 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 118,939 alive
-- **Liquaesids**: tiny temperate grazers, 118,430 alive (thinking)
-- **Lybrurons**: tiny temperate grazers, 79,962 alive
+- **Kashoulops**: tiny heat-loving filter-feeders, 198,335 alive
+- **Huhaxops**: tiny temperate filter-feeders, 149,087 alive
+- **Hiamami**: tiny temperate grazers, 136,973 alive (thinking)
+- **Kukutha**: tiny heat-loving filter-feeders, 127,330 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 122,657 alive
+- **Liquaesids**: tiny temperate grazers, 118,941 alive (thinking)
+- **Kroshaxons**: tiny temperate filter-feeders, 118,131 alive
+- **Lybrurons**: tiny temperate grazers, 81,346 alive
