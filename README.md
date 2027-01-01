@@ -1,6 +1,6 @@
 # The world of Yusax
 
-**Year 120,400** · tick 6376 · 27 living species · 8 nations
+**Year 120,500** · tick 6377 · 27 living species · 8 nations
 
 This branch is the world's save file. A robot commits here every hour. Nobody edits it by hand.
 Every commit is one century. Read the commit log and you are reading history.
@@ -24,22 +24,22 @@ Every commit is one century. Read the commit log and you are reading history.
 
 | Nation | Era | People | Land | Stability |
 | --- | --- | ---: | ---: | ---: |
-| Niania Free Cities | Space Age | 69,301 | 75 | 63 |
-| Gaetyx Theocracy | Atomic Age | 47,200 | 72 | 52 |
-| Pumour Free Cities | Space Age | 43,377 | 98 | 62 |
-| Nokrour Chosen | Space Age | 43,325 | 69 | 73 |
-| Paeshon League | Space Age | 34,982 | 112 | 49 |
-| Theraeth Kingdom | Renaissance | 20,066 | 49 | 86 |
-| Kryril Chosen | Space Age | 1,944 | 10 | 75 |
-| Vimu Theocracy | Atomic Age | 1,462 | 1 | 65 |
+| Niania Free Cities | Space Age | 69,365 | 75 | 65 |
+| Gaetyx Theocracy | Atomic Age | 47,404 | 72 | 52 |
+| Pumour Free Cities | Space Age | 43,387 | 98 | 65 |
+| Nokrour Chosen | Space Age | 43,329 | 69 | 71 |
+| Paeshon League | Space Age | 35,355 | 112 | 48 |
+| Theraeth Kingdom | Renaissance | 20,150 | 49 | 88 |
+| Kryril Chosen | Space Age | 1,945 | 10 | 71 |
+| Vimu Theocracy | Atomic Age | 1,468 | 1 | 66 |
 
 ## Most common species
 
-- **Thudriaxids**: tiny temperate filter-feeders, 213,049 alive
-- **Huhaxops**: tiny temperate filter-feeders, 153,531 alive
-- **Liquaesids**: tiny temperate grazers, 126,025 alive (thinking)
-- **Vashuthari**: tiny cold-loving filter-feeders, 114,594 alive
-- **Kroshaxons**: tiny temperate filter-feeders, 105,843 alive
-- **Nithasons**: tiny heat-loving grazers, 75,461 alive (thinking)
-- **Kukutha**: tiny heat-loving filter-feeders, 63,730 alive
-- **Yaehuxons**: tiny temperate sea hunters, 57,013 alive
+- **Thudriaxids**: tiny temperate filter-feeders, 213,832 alive
+- **Huhaxops**: tiny temperate filter-feeders, 151,089 alive
+- **Liquaesids**: tiny temperate grazers, 126,278 alive (thinking)
+- **Vashuthari**: tiny cold-loving filter-feeders, 113,638 alive
+- **Kroshaxons**: tiny temperate filter-feeders, 106,609 alive
+- **Nithasons**: tiny heat-loving grazers, 75,245 alive (thinking)
+- **Kukutha**: tiny heat-loving filter-feeders, 68,923 alive
+- **Yaehuxons**: tiny temperate sea hunters, 57,598 alive
